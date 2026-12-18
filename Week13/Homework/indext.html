@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Milti-channel controller</title>
+    <title>Sound machine</title>
 
     <style>
         .video {
@@ -22,22 +22,25 @@
 
 </head>
 <body>
-    <h1>A Milti-channel controller</h1>
+    <h1>A Sound machine</h1>
     <div class="video">
-        <iframe src="https://www.youtube-nocookie.com/embed/TjxJArnTzD4" allow="autoplay; encrypted-media;fullscreen" title="Demonstration Video"></iframe>
+        <iframe src="https://www.youtube-nocookie.com/embed/1gNUrMzpPyo" allow="autoplay; encrypted-media;fullscreen" title="Demonstration Video 1"></iframe>
     </div>
       
     <p>
         The idea: 
     </p>
     <p>
-        For this project I used a 2-axis joystick and a button as inputs to send three values from ESP32 to Processing, as the servo's angle, the length of the line, and a new random color. 
+        For this project I built a sound machine inspired by electric bass: a small machine that plays simple bass lines like a bass guitar plays in a band. The ESP32 reads sensors that determines pattern, pitch, speed, and volume, and sends their values over to a Processing sketch. Processing creates the bass sound with the Sound library and shows the pattern, pitch, and speed on screen.
     </p>
+    <div class="video">
+        <iframe src="https://www.youtube-nocookie.com/embed/zGRFzYQBr_E" allow="autoplay; encrypted-media;fullscreen" title="Demonstration Video 2"></iframe>
+    </div>
     <p>
         The result:
     </p>
     <p>
-        A micro servo moves as the joystick moves (left or right), and a line in Processing copies the movement. joystick up and down makes the line longer or shorter. Every button press gives the line a new random color. (With Claude AI assistance.)
+        The four buttons each has a rhythm pattern link to it, allowing pattern changes. Ultrasonic sensor controls the pitch: the closer the object before it, the higher the note. Joystick controls the speed, from 80 to 150 BPM. Potentiometer controls the volume. (With Claude AI assistance.)
     </p>
 </body>
 </html>
